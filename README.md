@@ -2520,6 +2520,7 @@ A practical path from idea to startup:
 ### Venture Capital Discovery and Fundraising
 - [Crunchbase](https://www.crunchbase.com/) --- Research investors, funding rounds, and startup activity.
 - [Dealroom](https://dealroom.co/) --- Startup ecosystem data and venture capital intelligence.
+- [First Check Atlas](https://creditable.vc/first-check/lead-investors) --- Pre-seed and seed investor roles, round sources and published pitch instructions.
 - [Tracxn](https://tracxn.com/) --- Startup, investor, and private-market research.
 - [PitchBook](https://pitchbook.com/) --- Venture capital, private equity, and deal intelligence.
 - [CB Insights](https://www.cbinsights.com/) --- Private-company intelligence and investor research.
@@ -2560,6 +2561,7 @@ A practical path from idea to startup:
 - [Berkeley SkyDeck](https://skydeck.berkeley.edu/) --- Startup accelerator and investment program.
 - [MassChallenge Switzerland](https://masschallenge.org/) --- Startup support and accelerator programs.
 - [Seedcamp](https://seedcamp.com/) --- European early-stage venture capital and founder support.
+- [Creditable Builder Program](https://creditable.vc/apply) --- Funded AI plan and builder network for selected projects under a proposed 7% equity partnership requiring a separate agreement.
 
 ### Government Grants and Startup Funding in India
 - [Startup India](https://www.startupindia.gov.in/) --- Government portal for startup recognition, schemes, and ecosystem resources.
