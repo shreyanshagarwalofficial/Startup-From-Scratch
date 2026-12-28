@@ -864,6 +864,7 @@ A practical path from idea to startup:
 - [Hootsuite](https://www.hootsuite.com/) --- Social account and brand management.
 - [Sprout Social](https://sproutsocial.com/) --- Social listening and reputation management.
 - [Buffer](https://buffer.com/) --- Social publishing and brand consistency.
+- [Sofia](https://www.sofia-post.com/en) — Turn product photos into editable captions and schedule social posts.
 - [Metricool](https://metricool.com/) --- Social media and brand performance analytics.
 - [Social Blade](https://socialblade.com/) --- Public social account statistics.
 - [Similarweb](https://www.similarweb.com/) --- Website traffic and competitor research.
