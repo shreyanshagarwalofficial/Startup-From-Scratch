@@ -1408,6 +1408,7 @@ A practical path from idea to startup:
 - [ZoomInfo](https://www.zoominfo.com/) --- B2B company intelligence and contact data.
 - [Leadfeeder](https://www.leadfeeder.com/) --- Website visitor identification for B2B sales.
 - [Dealfront](https://www.dealfront.com/) --- B2B lead generation and website visitor intelligence.
+- [Leadsets](https://www.leadsets.ai/) — Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply).
 - [Warmly](https://www.warmly.ai/) --- Website visitor intelligence and sales engagement.
 - [Lead Forensics](https://www.leadforensics.com/) --- B2B website visitor identification.
 - [Visitor Queue](https://www.visitorqueue.com/) --- Website visitor tracking for lead generation.
