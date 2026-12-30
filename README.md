@@ -611,6 +611,7 @@ A practical path from idea to startup:
 - [TrustRadius](https://www.trustradius.com/) --- Research detailed software reviews and buyer experiences.
 - [Software Advice](https://www.softwareadvice.com/) --- Investigate business software categories and buyer requirements.
 - [AlternativeTo](https://alternativeto.net/) --- Discover competing products and alternatives across software categories.
+- [Altworthy](https://altworthy.com/) --- Compare alternatives to Big Tech apps and check who owns each service using dated sources.
 - [SaaSHub](https://www.saashub.com/) --- Compare software solutions and research competitors.
 - [Slant](https://www.slant.co/) --- Explore community recommendations and comparisons between products.
 - [StackShare](https://stackshare.io/) --- Research technology stacks used by companies and developers.
